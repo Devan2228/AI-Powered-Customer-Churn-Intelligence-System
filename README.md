@@ -1,4 +1,4 @@
-# Customer Churn Intelligence System
+# AI-Powered Customer Churn Intelligence System
 
 An end-to-end analytics project that predicts customer churn, identifies the key drivers behind it, and visualizes actionable insights for a business team — built using SQL, Python, Machine Learning, and Power BI.
 
